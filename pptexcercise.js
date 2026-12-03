@@ -10,10 +10,6 @@ if (Number % 2 === 0) {
   console.log("even number");
 }
 
-//Write a code to check whether the number is prime number or not
-//○ Example: 7 → 7 is a prime number
-//○ Example: 6 → 6 is not a prime number
-
 // Write a code to find the sum of the numbers 1 to N
 // ○ Example: 5 → 1 + 2 + 3 + 4 + 5 = 15
 // ○ Example: 3 → 1 + 2 + 3 = 6
@@ -59,3 +55,23 @@ while (i < Number3) {
 }
 
 console.log(fibNumber);
+
+//Write a code to check whether the number is prime number or not
+//○ Example: 7 → 7 is a prime number
+//○ Example: 6 → 6 is not a prime number
+
+const Number4 = 89;
+nearestPrime = Math.floor(Math.sqrt(Number4));
+//console.log(nearestPrime);
+let a = 0;
+
+for (let i = 2; i <= nearestPrime; i++) {
+  a = Number4 % i;
+  if (Number4 % i === 0) break;
+}
+//console.log(a);
+if (a === 0) {
+  console.log(Number4 + " is not a prime number");
+} else {
+  console.log(Number4 + " is a prime number");
+}
