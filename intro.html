@@ -1,0 +1,23 @@
+<script>
+  function mathResult() {
+    const number1 = Number(prompt("Masukan digit pertama"));
+    const number2 = Number(prompt("Masukan digit kedua"));
+    const numberOperator = prompt("Masukan operator matematika (+ / - *)");
+    return [number1, number2, numberOperator];
+  }
+
+  let [number1, number2, numberOperator] = mathResult();
+
+  let result;
+  if (numberOperator === "+") {
+    alert((result = number1 + number2));
+  } else if (numberOperator === "-") {
+    alert((result = number1 - number2));
+  } else if (numberOperator === "*") {
+    alert((result = number1 * number2));
+  } else if (numberOperator === "/") {
+    alert((result = number1 / number2));
+  } else {
+    alert((result = "Undefined"));
+  }
+</script>
