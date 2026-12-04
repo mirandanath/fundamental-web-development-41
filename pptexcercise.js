@@ -60,12 +60,14 @@ console.log(fibNumber);
 //○ Example: 7 → 7 is a prime number
 //○ Example: 6 → 6 is not a prime number
 
-const Number4 = 89;
+const Number4 = 2;
 nearestPrime = Math.floor(Math.sqrt(Number4));
 //console.log(nearestPrime);
 let a = 0;
 
-for (let i = 2; i <= nearestPrime; i++) {
+for (let i = 0; i <= nearestPrime; i++) {
+  if (i === 0) continue;
+  if (i === 1) continue;
   a = Number4 % i;
   if (Number4 % i === 0) break;
 }
