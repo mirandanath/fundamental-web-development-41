@@ -2,19 +2,18 @@
 //○ Example: 25 → odd number, 2 → even number
 
 const Number = 2;
-let numberStatus;
 
 if (Number % 2 === 0) {
-  console.log("odd number");
+  console.log(Number + " → even number");
 } else {
-  console.log("even number");
+  console.log(Number + " → odd number");
 }
 
 // Write a code to find the sum of the numbers 1 to N
 // ○ Example: 5 → 1 + 2 + 3 + 4 + 5 = 15
 // ○ Example: 3 → 1 + 2 + 3 = 6
 
-const Number1 = 3;
+const Number1 = 10;
 let sumNumber = 0;
 
 for (let i = 1; i > 0; i++) {
@@ -28,7 +27,7 @@ console.log(sumNumber);
 //○ Example: 4! → 4 x 3 x 2 x 1 = 24
 //○ Example: 6! → 6 x 5 x 4 x 3 x 2 x 1 = 720
 
-const Number2 = 6;
+const Number2 = 10;
 let facNumber = 1;
 
 for (let i = 1; i > 0; i++) {
@@ -41,7 +40,7 @@ console.log(facNumber);
 //Write a code to print the first N fibonacci numbers
 //○ Example: 15 → 610
 
-const Number3 = 15;
+const Number3 = 3;
 let F1Number = 0;
 let F2Number = 1;
 let fibNumber;
@@ -60,12 +59,10 @@ console.log(fibNumber);
 //○ Example: 7 → 7 is a prime number
 //○ Example: 6 → 6 is not a prime number
 
-const Number4 = 2;
-nearestPrime = Math.floor(Math.sqrt(Number4));
-//console.log(nearestPrime);
-let a = 0;
+const Number4 = 1;
+let a = 1;
 
-for (let i = 0; i <= nearestPrime; i++) {
+for (let i = 0; i < Number4; i++) {
   if (i === 0) continue;
   if (i === 1) continue;
   a = Number4 % i;
