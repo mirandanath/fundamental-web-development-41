@@ -1,26 +1,33 @@
 /*
-Write a function to insert multiple given integer (not an array) to an array and have a maximum size input. The 
-array can only have a maximum size from a given input. (if the maximum size of the given input is 5 than the array 
-can only contain 5 elements). 
-a. maxSize = 5, given integers is 5, 10, 24, 3, 6, 7, 8                                                                                                                                        
-The function will return [5, 10, 24, 3, 6]
+Write a function that takes an array of words and returns a string by concatenating the words in the array, separated 
+by commas and - the last word - by an 'and'.
+a.Example : arr =  ["apple", "banana", "cherry", "date"] → “apple,banana,cherry, and date”
 */
 
-const maxSize = 5;
-const integers = "5,10,24,7,4";
+const arr = ["apple", "banana", "cherry", "date"];
+let concatWord = arr[0];
 
-let newArray = [0];
-let newIntegers = integers + ",";
-
-function newArrayResult() {
-  for (let i = 0; i < maxSize; i++) {
-    newArray[i] = Number(newIntegers.substring(0, newIntegers.indexOf(",")));
-    newIntegers = newIntegers.substring(
-      newIntegers.indexOf(",") + 1,
-      newIntegers.length,
-    );
+for (let i = 1; i < arr.length; i++) {
+  if (i == arr.length - 1) {
+    concatWord = concatWord + ", and " + arr[i];
+  } else {
+    concatWord = concatWord + ", " + arr[i];
   }
-  return newArray;
 }
 
-console.log(newArrayResult());
+console.log(concatWord);
+
+// Cara cepat
+function ConcateArrString(arrStr) {
+  //1. Keluarkan string paling akhir dan tampung ke dalam variable baru
+  let lastStr = arrStr.pop();
+
+  //2. Join deret string dan tambahkan string yg paling akhir
+  return `${arrStr.join(", ")}, and ${lastStr}`;
+}
+
+console.log(
+  ConcateArrString(["Anggur", "Jeruk", "Nanas", "Mangga", "Stroberi"]),
+);
+
+

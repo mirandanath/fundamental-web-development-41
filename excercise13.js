@@ -1,20 +1,33 @@
 /*
-Write a function that will combine 2 given array into one array    
-a.Example : arr1 = [1, 2, 3], arr2 =  [4, 5, 6] → [1, 2, 3, 4, 5, 6] 
+Write a function from a given array of numbers and return the second smallest number
+a.Example : numbers = [5, 3, 1, 7, 2, 6] → 2
 */
 
-const arr1 = [1, 2, 3];
-const arr2 = [4, 5, 6];
-const lengthofArr1 = arr1.length;
+const numbers = [5, 3, 1, 7, 2, 6];
 
-//Cara 1
-const concatArr1 = arr1.concat(arr2);
-console.log(concatArr1);
+let min = numbers[0];
 
-//Cara 2
-
-for (let i = 0; i < arr2.length; i++) {
-  arr1[lengthofArr1 + i] = arr2[i];
+//mencari nilai minimum
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] < min) {
+    min = numbers[i];
+  } else {
+    min = min;
+  }
 }
 
-console.log(arr1);
+//mencari selisih terkecil dengan nilai minimum
+let selisih = numbers[0] - min;
+let secondMin = numbers[0];
+
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] - min < selisih && numbers[i] - min !== 0) {
+    secondMin = numbers[i];
+    selisih = numbers[i] - min;
+  } else {
+    secondMin = secondMin;
+    selisih - selisih;
+  }
+}
+
+console.log(secondMin);

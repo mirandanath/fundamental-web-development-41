@@ -1,20 +1,33 @@
 /*
-Write a function to find the difference in 2 given array
-a.Example : arr1 = [1, 2, 3, 4, 5], arr2 =  [3, 4, 5, 6, 7] → [1, 2, 6, 7] 
+Write a function that adds an element to the end of an array. However, the element should only be added if it is not 
+already in the array.
+a.Example : arr = [1, 2, 3, 4], newElement = 4   →   [1, 2, 3, 4]      
+b.Example : arr = [1, 2, 3, 4], newElement = 7   →   [1, 2, 3, 4, 7]
 */
 
-const arr1 = [1, 2, 3, 4, 5];
-const arr2 = [3, 4, 5, 6, 7];
-let uniqueArr = [];
+const arr = [1, 2, 3, 4];
+const newItem = 7;
+let duplicateStatus = 0;
 
-for (let i = 0; i < arr1.length; i++) {
-  if (arr2.includes(arr1[i]) === false && uniqueArr.includes(arr1[i]) === false)
-    uniqueArr.push(arr1[i]);
+for (let i = 0; i < arr.length; i++) {
+  if (arr[i] === newItem) {
+    duplicateStatus = 1;
+  } else {
+    duplicateStatus = duplicateStatus;
+  }
 }
 
-for (let i = 0; i < arr2.length; i++) {
-  if (arr1.includes(arr2[i]) === false && uniqueArr.includes(arr2[i]) === false)
-    uniqueArr.push(arr2[i]);
+if (duplicateStatus === 0) {
+  arr.push(newItem);
 }
 
-console.log(uniqueArr);
+console.log(arr);
+
+// Cara cepat
+
+function AddItemArray(arrNumbers, newItem) {
+  if (arrNumbers.includes(newItem) === false) arrNumbers.push(newItem);
+  return arrNumbers;
+}
+
+console.log(AddItemArray([1, 2, 3, 4], 7));
