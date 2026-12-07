@@ -33,3 +33,20 @@ for (let i = 0; i < arrNumber.length; i++) {
   sum = sum + arrNumber[i];
 }
 console.log("Average : " + sum / arrNumber.length);
+
+// Cara cepat
+
+function FindLowestHighestWithSort(numbers) {
+  let numbersSorted = numbers.sort((a, b) => a - b);
+  let numbersReduced = numbers.reduce(
+    (prevValue, currentValue) => prevValue + currentValue,
+    0,
+  );
+  let lowest = numbersSorted[0];
+  let highest = numbersSorted[numbersSorted.length - 1];
+  let average = numbersReduced / numbers.length;
+
+  return `Lowest number is ${lowest}. Highest number is ${highest}. Average numbers is ${average}`;
+}
+
+console.log(FindLowestHighestWithSort([1, 100, 25, 50, 3]));
