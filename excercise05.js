@@ -22,3 +22,12 @@ if (duplicateStatus === 0) {
 }
 
 console.log(arr);
+
+// Cara cepat
+
+function AddItemArray(arrNumbers, newItem) {
+  if (arrNumbers.includes(newItem) === false) arrNumbers.push(newItem);
+  return arrNumbers;
+}
+
+console.log(AddItemArray([1, 2, 3, 4], 7));
