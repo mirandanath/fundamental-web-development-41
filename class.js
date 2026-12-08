@@ -24,3 +24,29 @@ console.log(user1); // disini address belum ada karena belum di definisikan
 console.log(user2);
 user1.addAddress("Bogor"); //mendefinisikan address
 console.log(user1);
+
+//Encapsulation
+
+class BankAccount {
+  fullName = "";
+  #balance = 0;
+
+  constructor(fullName, initBalance) {
+    this.fullName = fullName;
+    this.#balance = initBalance;
+    Object.freeze(this);
+  }
+  set updateBalance(newBalance) {
+    if (newBalance <= 0) returnthis.#balance += newBalance;
+  }
+
+  get readBalance() {
+    return this.#balance;
+  }
+}
+
+const user01 = new BankAccount("M. Defryan", 1000000);
+//user01.balance = -999;
+user01.updateBalance = 500000;
+console.log(user01.readBalance);
+console.log(user01);
