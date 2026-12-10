@@ -20,11 +20,11 @@ function maxNumberofWords(item) {
   let maxNumber = 0;
   let result = 0;
   for (let i = 0; i < arraySumSpace.length; i++) {
-    if (arraySumSpace[i] >= maxNumber) {
+    if (arraySumSpace[i] > maxNumber) {
       maxNumber = arraySumSpace[i];
-      result = arraySumSpace[i] + 1;
     }
   }
+  result = maxNumber + 1;
   return result;
 }
 
@@ -39,5 +39,3 @@ console.log(
 console.log(
   maxNumberofWords(["please wait", "continue to fight", "continue to win"]),
 );
-
-console.log(maxNumberofWords(["nathania"]));
