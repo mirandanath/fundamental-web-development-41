@@ -1,4 +1,4 @@
-const carts = [];
+const carts = ["Kaos", "Sepatu", "Celana"];
 
 function DeleteItem() {
   return new Promise((resolve, reject) => {
