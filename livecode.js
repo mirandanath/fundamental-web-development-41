@@ -11,7 +11,7 @@ function maxNumberofWords(item) {
       }
     }
     //Memasukkan jumlah space ke dalam array dan mereset angka sumSpace
-    arraySumSpace.push(sumSpace);
+    arraySumSpace.push(sumSpace + 1);
     sumSpace = 0;
   }
 
@@ -22,7 +22,7 @@ function maxNumberofWords(item) {
   for (let i = 0; i < arraySumSpace.length; i++) {
     if (arraySumSpace[i] > maxNumber) {
       maxNumber = arraySumSpace[i];
-      result = arraySumSpace[i] + 1;
+      result = arraySumSpace[i];
     }
   }
   return result;
@@ -39,3 +39,5 @@ console.log(
 console.log(
   maxNumberofWords(["please wait", "continue to fight", "continue to win"]),
 );
+
+console.log(maxNumberofWords(["nathania"]));
